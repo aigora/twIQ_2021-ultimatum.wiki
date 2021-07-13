@@ -8,7 +8,8 @@ Nuestro reto fue inspirado en esta imagen, y nos planteamos cuál sería la mejo
 **_CÓDIGO_**
 
 
-Para empezar añadimos las siguientes librerías.
+Para empezar añadimos las siguientes librerías:
+![](https://github.com/aigora/twIQ_2021-ultimatum/blob/master/imagenes/captura%201.png)
 
 
 
