@@ -5,9 +5,12 @@
 
 Nuestro reto fue inspirado en esta imagen, y nos planteamos cuál sería la mejor manera de programarlo y llevar a cabo el trabajo.  Como veis hay muchas más figuras que un simple piedra, papel y tijera. En total hay 15 figuras y el ganador lo determina el sentido de la flecha. Si nos fijamos cada figura gana a  los 7 siguientes y pierde con los otros 7. Por lo tanto mantener el orden de las figuras es vital para simplificar el programa. 
 
-Para empezar metimos un vector de estructura para nombrar cada una de las figuras y ordenarlas en el orden de la imagen de la imagen anterior.
+**_CÓDIGO_**
 
-![](https://discord.com/channels/858041914330185769/858041914787758092/864427645431971880)
+
+Para empezar añadimos las siguientes librerías.
+
+
 
 
 
