@@ -15,9 +15,9 @@ Para empezar añadimos las siguientes librerías:
 
 Después con un vector de estructura, ordenamos y nombramos los personajes para facilitar al usuario el juego.
 
-struct figuras{\n
-        char nombre[30];\n
-        int num;\n
+struct figuras{
+        char nombre[30];
+        int num;
 };
 
 La idea principal del juego era pedir al usuario que elija un número con una figura asignada y que con el comando random, el ordenador elija otro número. 
