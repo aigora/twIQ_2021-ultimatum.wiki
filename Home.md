@@ -20,6 +20,25 @@ struct figuras{
         int num;
 };
 
+
+
+Nada más abrir el compildor nos salta el menú del juego, el cuál el jugador debe decidir qué hacer.
+
+![](https://github.com/aigora/twIQ_2021-ultimatum/blob/master/imagenes/captura%204.png)
+
+
 La idea principal del juego era pedir al usuario que elija un número con una figura asignada y que con el comando random, el ordenador elija otro número. 
 
+![](https://github.com/aigora/twIQ_2021-ultimatum/blob/master/imagenes/ccaptura%205.png)
+
 Con el siguiente bucle hicimos que se imprimiera el nombre de la figura correspondiente con el número elegido para que el jugador sepa cuál era su elección. Como dijimos anteriormente,el orden era vital. Si el ordenador sacaba una figura correspondiente con las 7 siguientes, ganaba el jugador, si la figura no era ninguna de esas ganaba el ordenador, sin embargo si tenían el mismo número, empataban.
+
+
+![](https://github.com/aigora/twIQ_2021-ultimatum/blob/master/imagenes/captura6.png)
+
+Y así sucesivamente era la dinámica del juego. 
+
+
+
+Hemos usado ficheros para guardar la ultima partida ganada de tal forma que el jugador sepa si ha perdido, ganada o empatado mas claramente la partida.
+
